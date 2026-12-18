@@ -24,36 +24,30 @@
 <h3 align="center">A passionate Developer from India</h3>
 
 
-
-<!--- language icon --->
-
-
+<!-- Animated Tech Stack Icons -->
 <div align="center">
 
-  <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="icon"width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/kubernetes-icon.svg" alt="icon" width="50" height="50">
-  
+  <!-- Languages & Frontend -->
+  <img src="https://techstack-generator-tsg.vercel.app/js-icon.svg" width="50" height="50" alt="JavaScript"/>
+  <img src="https://techstack-generator-tsg.vercel.app/ts-icon.svg" width="50" height="50" alt="TypeScript"/>
+  <img src="https://techstack-generator-tsg.vercel.app/react-icon.svg" width="50" height="50" alt="React"/>
+  <img src="https://techstack-generator-tsg.vercel.app/redux-icon.svg" width="50" height="50" alt="Redux"/>
 
+  <br/>
 
-  <br>
+  <!-- Backend & DevOps -->
+  <img src="https://techstack-generator-tsg.vercel.app/docker-icon.svg" width="50" height="50" alt="Docker"/>
+  <img src="https://techstack-generator-tsg.vercel.app/kubernetes-icon.svg" width="50" height="50" alt="Kubernetes"/>
+  <img src="https://techstack-generator-tsg.vercel.app/restapi-icon.svg" width="50" height="50" alt="REST API"/>
+  <img src="https://techstack-generator-tsg.vercel.app/aws-icon.svg" width="50" height="50" alt="AWS"/>
 
+  <br/>
 
-  <img src="https://techstack-generator.vercel.app/redux-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/prettier-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/restapi-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="50" height="50" />
-  
-  
-
+  <!-- Development Tools -->
+  <img src="https://techstack-generator-tsg.vercel.app/github-icon.svg" width="50" height="50" alt="GitHub"/>
+  <img src="https://techstack-generator-tsg.vercel.app/prettier-icon.svg" width="50" height="50" alt="Prettier"/>
 
 </div>
-
 
 
 
