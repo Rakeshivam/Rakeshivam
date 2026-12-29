@@ -17,6 +17,12 @@
   <a href="mailto:hey.rakeshindia@gmail.com">
     <img src="https://img.shields.io/badge/-rakesh@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white" />
   </a>
+  <a href="https://github.com/Rakeshivam?tab=followers">
+    <img src="https://img.shields.io/github/followers/Rakeshivam?style=flat-square&logo=github&label=Followers&color=8957e5" />
+  </a>
+  <a href="https://github.com/Rakeshivam?tab=repositories">
+    <img src="https://img.shields.io/github/stars/Rakeshivam?affiliations=OWNER&style=flat-square&logo=github&label=Stars&color=ffb86c" />
+  </a>
 </p>
 </div>
 
@@ -207,6 +213,14 @@ I am a Information Technology graduate from Dr. Ram Manohar Lohia Avadh Universi
 
 
 
+
+### 🏆 GitHub Trophies
+
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img width="705" src="https://trophy.ryglcloud.net/?username=Rakeshivam&theme=dracula&column=6&row=2&margin-w=12&margin-h=12&no-frame=true" alt="Rakeshivam GitHub Trophies" />
+  </a>
+</p>
 
 ### 📈 Github Statistics
 <!-- <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rakeshivam&show_icons=true&locale=en&layout=compact" alt="rakeshivam" /></p>
